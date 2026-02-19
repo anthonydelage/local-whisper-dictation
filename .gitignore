@@ -1,0 +1,8 @@
+.DS_Store
+
+# Local runtime checkout and downloaded models
+whisper.cpp/
+
+# Local runtime artifacts
+*.log
+tmp/
